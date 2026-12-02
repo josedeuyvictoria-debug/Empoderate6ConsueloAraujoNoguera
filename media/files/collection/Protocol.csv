@@ -1,0 +1,9 @@
+﻿Attribute,Type,Description
+pid,pid,Identificador único
+label,label,Nombre visible
+Type,text,tipo de elemento 
+Year,date,año
+Source,text,fuente informativa
+isPartOf,text,hace parte de 
+Description,text,descripción del elemento
+Url,text,Fuente digital

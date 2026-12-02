@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://josedeuyvictoria-debug.github.io/Empoderate6ConsueloAraujoNoguera/sitemap.xml
