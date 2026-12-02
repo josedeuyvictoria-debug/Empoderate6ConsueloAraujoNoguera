@@ -1,6 +1,6 @@
 ==========================================
 MIRLA COLLECTION GENERATOR - HEALTH REPORT
-Date: 2/12/2026, 6:34:20 p. m.
+Date: 2/12/2026, 6:35:34 p. m.
 ==========================================
 
 [SUCCESS] Build completed perfectly. No errors or warnings detected.
@@ -8,5 +8,5 @@ Date: 2/12/2026, 6:34:20 p. m.
 ==========================================
 [Mirla Plugin] Starting Generation & Validation...
 [Mirla Plugin] Loaded Main Protocol Schema.
-[Mirla Plugin] Copied OpenSeadragon icons to C:\Users\JoseA\Documents\Publii\sites\empoderate-6-la-cacica-vive\preview\media\plugins\mirla\osd_icons
+[Mirla Plugin] Copied OpenSeadragon icons to C:\Users\JoseA\Documents\Publii\sites\empoderate-6-la-cacica-vive\output\media\plugins\mirla\osd_icons
 [Mirla Plugin] Page Generation: Wrote 10 individual item pages to the /item/ directory.
